@@ -1,0 +1,192 @@
+{
+  "bias": {
+    "legit_https_www_share": 1.0,
+    "phish_https_www_share": 0.0243,
+    "legit_with_path_share": 0.0,
+    "phish_with_path_share": 0.2836
+  },
+  "split": "GroupShuffleSplit by registrable domain, 80/20, seed 42",
+  "test_size": 46617,
+  "experiments": {
+    "Full URL (shortcut)": {
+      "accuracy": 0.9968,
+      "precision": 1.0,
+      "recall": 0.9923,
+      "f1": 0.9961,
+      "roc_auc": 0.9986,
+      "false_positive_rate": 0.0,
+      "recall_at_1pct_fpr": 0.9962,
+      "confusion": {
+        "tn": 27106,
+        "fp": 0,
+        "fn": 150,
+        "tp": 19361
+      },
+      "spot_checks": {
+        "https://github.com/KrishamA1": 0.988,
+        "https://www.bbc.co.uk/news/technology": 0.096,
+        "https://login.microsoftonline.com/common/oauth2/authorize": 0.996,
+        "https://docs.python.org/3/library/urllib.parse.html": 0.987,
+        "https://www.cardiffmet.ac.uk/study/postgraduate": 0.152,
+        "https://www.gov.uk/check-state-pension": 0.058,
+        "http://paypal-secure-login.firebaseapp.com/verify": 1.0,
+        "https://metamask-wallet-restore.godaddysites.com": 0.938,
+        "https://hmrc-tax-refund-claim-online.com/login": 0.996,
+        "https://secure-account-verify-microsoft365.web.app": 0.998,
+        "http://198.51.100.23/office365/login.php": 1.0
+      }
+    },
+    "Hostname (shortcut)": {
+      "accuracy": 0.8723,
+      "precision": 0.9337,
+      "recall": 0.7481,
+      "f1": 0.8307,
+      "roc_auc": 0.9232,
+      "false_positive_rate": 0.0383,
+      "recall_at_1pct_fpr": 0.6733,
+      "confusion": {
+        "tn": 26069,
+        "fp": 1037,
+        "fn": 4914,
+        "tp": 14597
+      },
+      "spot_checks": {
+        "https://github.com/KrishamA1": 0.698,
+        "https://www.bbc.co.uk/news/technology": 0.021,
+        "https://login.microsoftonline.com/common/oauth2/authorize": 0.952,
+        "https://docs.python.org/3/library/urllib.parse.html": 0.507,
+        "https://www.cardiffmet.ac.uk/study/postgraduate": 0.006,
+        "https://www.gov.uk/check-state-pension": 0.002,
+        "http://paypal-secure-login.firebaseapp.com/verify": 0.999,
+        "https://metamask-wallet-restore.godaddysites.com": 0.997,
+        "https://hmrc-tax-refund-claim-online.com/login": 0.835,
+        "https://secure-account-verify-microsoft365.web.app": 1.0,
+        "http://198.51.100.23/office365/login.php": 0.984
+      }
+    },
+    "Registrable domain": {
+      "accuracy": 0.8464,
+      "precision": 0.914,
+      "recall": 0.6987,
+      "f1": 0.792,
+      "roc_auc": 0.9054,
+      "false_positive_rate": 0.0473,
+      "recall_at_1pct_fpr": 0.573,
+      "confusion": {
+        "tn": 25823,
+        "fp": 1283,
+        "fn": 5878,
+        "tp": 13633
+      },
+      "spot_checks": {
+        "https://github.com/KrishamA1": 0.733,
+        "https://www.bbc.co.uk/news/technology": 0.036,
+        "https://login.microsoftonline.com/common/oauth2/authorize": 0.682,
+        "https://docs.python.org/3/library/urllib.parse.html": 0.06,
+        "https://www.cardiffmet.ac.uk/study/postgraduate": 0.01,
+        "https://www.gov.uk/check-state-pension": 0.049,
+        "http://paypal-secure-login.firebaseapp.com/verify": 0.999,
+        "https://metamask-wallet-restore.godaddysites.com": 0.991,
+        "https://hmrc-tax-refund-claim-online.com/login": 0.817,
+        "https://secure-account-verify-microsoft365.web.app": 0.999,
+        "http://198.51.100.23/office365/login.php": 0.96
+      }
+    }
+  },
+  "final": {
+    "accuracy": 0.8453,
+    "precision": 0.92,
+    "recall": 0.6905,
+    "f1": 0.7889,
+    "roc_auc": 0.9054,
+    "false_positive_rate": 0.0432,
+    "recall_at_1pct_fpr": 0.6004,
+    "confusion": {
+      "tn": 25935,
+      "fp": 1171,
+      "fn": 6039,
+      "tp": 13472
+    }
+  },
+  "spot_checks_final": [
+    {
+      "url": "https://github.com/KrishamA1",
+      "expected": "legitimate",
+      "domain": "github.com",
+      "probability": 0.38799939692831303,
+      "verdict": "Low risk (official domain)"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/technology",
+      "expected": "legitimate",
+      "domain": "bbc.co.uk",
+      "probability": 0.033053726066933915,
+      "verdict": "Low risk"
+    },
+    {
+      "url": "https://login.microsoftonline.com/common/oauth2/authorize",
+      "expected": "legitimate",
+      "domain": "microsoftonline.com",
+      "probability": 0.7940327418027875,
+      "verdict": "Low risk (official domain)"
+    },
+    {
+      "url": "https://docs.python.org/3/library/urllib.parse.html",
+      "expected": "legitimate",
+      "domain": "python.org",
+      "probability": 0.04895645376275335,
+      "verdict": "Low risk"
+    },
+    {
+      "url": "https://www.cardiffmet.ac.uk/study/postgraduate",
+      "expected": "legitimate",
+      "domain": "cardiffmet.ac.uk",
+      "probability": 0.0075424995445534,
+      "verdict": "Low risk"
+    },
+    {
+      "url": "https://www.gov.uk/check-state-pension",
+      "expected": "legitimate",
+      "domain": "www.gov.uk",
+      "probability": 0.039846928930827,
+      "verdict": "Low risk"
+    },
+    {
+      "url": "http://paypal-secure-login.firebaseapp.com/verify",
+      "expected": "phishing pattern",
+      "domain": "paypal-secure-login.firebaseapp.com",
+      "probability": 0.9999990177822364,
+      "verdict": "Likely phishing"
+    },
+    {
+      "url": "https://metamask-wallet-restore.godaddysites.com",
+      "expected": "phishing pattern",
+      "domain": "godaddysites.com",
+      "probability": 0.9998296001002787,
+      "verdict": "Likely phishing"
+    },
+    {
+      "url": "https://hmrc-tax-refund-claim-online.com/login",
+      "expected": "phishing pattern",
+      "domain": "hmrc-tax-refund-claim-online.com",
+      "probability": 0.9954202814846757,
+      "verdict": "Likely phishing"
+    },
+    {
+      "url": "https://secure-account-verify-microsoft365.web.app",
+      "expected": "phishing pattern",
+      "domain": "secure-account-verify-microsoft365.web.app",
+      "probability": 0.9999999722869294,
+      "verdict": "Likely phishing"
+    },
+    {
+      "url": "http://198.51.100.23/office365/login.php",
+      "expected": "phishing pattern",
+      "domain": "198.51.100.23",
+      "probability": 0.999982057757757,
+      "verdict": "Likely phishing"
+    }
+  ],
+  "export_max_difference": 3.0531133177191805e-16,
+  "seconds": 109.1
+}
